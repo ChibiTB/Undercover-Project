@@ -1,5 +1,5 @@
 import { StatusBar } from 'expo-status-bar';
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Platform, Pressable, StyleSheet, Text, View, StatusBar as RNStatusBar } from 'react-native';
 
 import { SoundManager } from './src/audio/SoundManager';

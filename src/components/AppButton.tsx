@@ -1,4 +1,3 @@
-import React from 'react';
 import { Pressable, StyleSheet, Text, ViewStyle } from 'react-native';
 
 import { useTheme } from '../state/SettingsContext';

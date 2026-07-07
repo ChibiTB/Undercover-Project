@@ -15,7 +15,8 @@ const buildDir = path.join(projectRoot, '.testbuild');
 function compile() {
   execSync(
     'npx tsc src/logic/engine.ts --outDir .testbuild --module commonjs ' +
-      '--target es2020 --moduleResolution node --esModuleInterop --skipLibCheck',
+      '--target es2020 --moduleResolution node --esModuleInterop --skipLibCheck ' +
+      '--ignoreConfig --ignoreDeprecations 6.0',
     { cwd: projectRoot, stdio: 'inherit' }
   );
 }

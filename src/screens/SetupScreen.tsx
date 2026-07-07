@@ -1,4 +1,3 @@
-import React from 'react';
 import { Pressable, StyleSheet, Switch, Text, TextInput, View } from 'react-native';
 
 import { AppButton } from '../components/AppButton';
