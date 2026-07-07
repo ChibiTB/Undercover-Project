@@ -78,7 +78,7 @@ export function FlipCard({
 const styles = StyleSheet.create({
   container: { width: '100%', aspectRatio: 0.68, maxHeight: 460, alignSelf: 'center' },
   face: {
-    ...StyleSheet.absoluteFill,
+    ...StyleSheet.absoluteFillObject,
     backfaceVisibility: 'hidden',
     borderRadius: 24,
     overflow: 'hidden',
