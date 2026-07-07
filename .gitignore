@@ -1,0 +1,15 @@
+node_modules/
+.expo/
+.testbuild/
+dist/
+.claude/settings.local.json
+web-build/
+*.log
+.DS_Store
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.tsbuildinfo
